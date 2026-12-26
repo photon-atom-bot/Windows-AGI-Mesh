@@ -1,0 +1,39 @@
+name: MZM Agent Runtime scaffold inventory validation
+on:
+  workflow_call:
+    inputs:
+      source_ref:
+        description: Full 40-character commit SHA of Windows-AGI-Mesh to validate
+        required: true
+        type: string
+permissions:
+  contents: read
+jobs:
+  validate-scaffold-inventory:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Fetch pinned source revision
+        env:
+          SOURCE_REF: ${{ inputs.source_ref }}
+        run: |
+          [[ "$SOURCE_REF" =~ ^[0-9a-f]{40}$ ]] || { echo 'source_ref must be a full lowercase commit SHA'; exit 1; }
+          git init source
+          git -C source remote add origin https://github.com/alexandrepedrosaai/Windows-AGI-Mesh.git
+          git -C source fetch --depth=1 origin "$SOURCE_REF"
+          git -C source checkout --detach FETCH_HEAD
+      - name: Check artifact range and C# scaffold metadata
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          root = Path('source/mzm-windows-sdk/runtime/agents')
+          files = sorted(root.glob('artifact-*.cs'))
+          numbers = [int(p.stem.split('-')[1]) for p in files]
+          if numbers != list(range(151, 181)):
+              raise SystemExit(f'expected artifacts 151..180, found {numbers}')
+          for number in numbers:
+              text = (root / f'artifact-{number}.cs').read_text(encoding='utf-8')
+              required = [f'namespace Mzm.WindowsSdk.Artifact{number};', f'class Artifact{number}Info', 'Section = "Agent Runtime"', f'ArtifactNumber = {number};', 'not a production implementation']
+              if any(item not in text for item in required):
+                  raise SystemExit(f'metadata mismatch in artifact-{number}.cs')
+          print('Validated 30 scaffold metadata stubs; this is not an agent runtime build.')
+          PY

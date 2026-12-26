@@ -1,0 +1,35 @@
+name: Self-test reusable consumer workflows
+on:
+  push:
+    branches:
+      - cross-deploy/reusable-consumer-workflows
+  pull_request:
+    branches:
+      - main
+permissions:
+  contents: read
+jobs:
+  ag-ui:
+    uses: ./.github/workflows/agi-mesh-ag-ui-agents.yml
+    with:
+      source_ref: 6f2aef13e5d1c9a573dbf62b6fb4cacfe61e659a
+  qsharp:
+    uses: ./.github/workflows/agi-mesh-qsharp-agents.yml
+    with:
+      source_ref: 6f2aef13e5d1c9a573dbf62b6fb4cacfe61e659a
+  windows-ai-quantum:
+    uses: ./.github/workflows/agi-mesh-windows-ai-quantum-agents.yml
+    with:
+      source_ref: 6f2aef13e5d1c9a573dbf62b6fb4cacfe61e659a
+  wsl-benchmark:
+    uses: ./.github/workflows/agi-mesh-wsl-benchmark-agents.yml
+    with:
+      source_ref: 6f2aef13e5d1c9a573dbf62b6fb4cacfe61e659a
+  photonic-bridge:
+    uses: ./.github/workflows/agi-mesh-photonic-acceleration-agents.yml
+    with:
+      source_ref: 6f2aef13e5d1c9a573dbf62b6fb4cacfe61e659a
+  mzm-runtime:
+    uses: ./.github/workflows/agi-mesh-mzm-runtime-agents.yml
+    with:
+      source_ref: 6f2aef13e5d1c9a573dbf62b6fb4cacfe61e659a
