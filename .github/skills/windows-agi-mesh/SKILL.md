@@ -17,3 +17,11 @@ Use this skill for repository-specific changes and reviews. The repository descr
 ## Boundaries and reporting
 
 Keep changes within the requested surface. Do not broaden a benchmark into an Azure hardware run or claim simulator results establish hardware behavior. Report the files and evidence examined, the exact checks actually performed and their outcomes, and any checks not run. State limitations plainly—for example, that syntax/static validation does not establish runtime behavior, or that hardware execution was not configured or performed. Separate documented facts from conclusions based on your own checks.
+
+## Zenith Training and Brainwave Inference Context
+
+- Perform model training locally in the configured Zenith environment. Project Brainwave is an FPGA target for inference with an already-trained model; it is not a training accelerator.
+- Keep training, model conversion/compatibility, and inference/deployment as separate stages. Treat Brainwave as a possible inference destination only after training has produced an identified artifact.
+- Do not assume a Zenith runner, hardware details, commands, data or artifact paths, resource limits, Brainwave model format, compiler/runtime, endpoint, service, or credentials. Follow only configuration documented in the project or explicitly supplied by the user; identify missing requirements instead of guessing.
+- Do not start or resume training, consume compute, incur costs, deploy, or invoke inference unless explicitly requested and the relevant authorized configuration is available. Do not claim target compatibility or successful execution without validation evidence.
+- Protect datasets, checkpoints, model artifacts, and credentials; keep them in authorized locations, preserve existing outputs, and respect applicable data/model licenses and approvals.
