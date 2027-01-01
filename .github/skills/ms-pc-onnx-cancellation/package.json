@@ -1,0 +1,21 @@
+{
+  "name": "@alexandrepedrosaai/ms-pc-onnx-cancellation",
+  "version": "0.1.0",
+  "description": "GitHub Copilot Agent Skill for ms-pc-onnx-cancellation.",
+  "files": [
+    "SKILL.md"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/alexandrepedrosaai/Windows-AGI-Mesh.git",
+    "directory": ".github/skills/ms-pc-onnx-cancellation"
+  },
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  },
+  "keywords": [
+    "github-copilot",
+    "agent-skill",
+    "windows-agi-mesh"
+  ]
+}

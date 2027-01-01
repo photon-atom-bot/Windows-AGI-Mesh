@@ -1,0 +1,21 @@
+{
+  "name": "@alexandrepedrosaai/ag-ui-agents",
+  "version": "0.1.0",
+  "description": "GitHub Copilot Agent Skill for ag-ui-agents.",
+  "files": [
+    "SKILL.md"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/alexandrepedrosaai/Windows-AGI-Mesh.git",
+    "directory": ".github/skills/ag-ui-agents"
+  },
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  },
+  "keywords": [
+    "github-copilot",
+    "agent-skill",
+    "windows-agi-mesh"
+  ]
+}

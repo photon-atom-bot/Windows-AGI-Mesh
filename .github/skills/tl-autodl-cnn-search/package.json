@@ -1,0 +1,21 @@
+{
+  "name": "@alexandrepedrosaai/tl-autodl-cnn-search",
+  "version": "0.1.0",
+  "description": "GitHub Copilot Agent Skill for tl-autodl-cnn-search.",
+  "files": [
+    "SKILL.md"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/alexandrepedrosaai/Windows-AGI-Mesh.git",
+    "directory": ".github/skills/tl-autodl-cnn-search"
+  },
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  },
+  "keywords": [
+    "github-copilot",
+    "agent-skill",
+    "windows-agi-mesh"
+  ]
+}

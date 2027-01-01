@@ -1,0 +1,21 @@
+{
+  "name": "@alexandrepedrosaai/quantum-pipeline-simulation-demo",
+  "version": "0.1.0",
+  "description": "GitHub Copilot Agent Skill for quantum-pipeline-simulation-demo.",
+  "files": [
+    "SKILL.md"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/alexandrepedrosaai/Windows-AGI-Mesh.git",
+    "directory": ".github/skills/quantum-pipeline-simulation-demo"
+  },
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  },
+  "keywords": [
+    "github-copilot",
+    "agent-skill",
+    "windows-agi-mesh"
+  ]
+}

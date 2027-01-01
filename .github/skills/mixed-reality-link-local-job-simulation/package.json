@@ -1,0 +1,21 @@
+{
+  "name": "@alexandrepedrosaai/mixed-reality-link-local-job-simulation",
+  "version": "0.1.0",
+  "description": "GitHub Copilot Agent Skill for mixed-reality-link-local-job-simulation.",
+  "files": [
+    "SKILL.md"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/alexandrepedrosaai/Windows-AGI-Mesh.git",
+    "directory": ".github/skills/mixed-reality-link-local-job-simulation"
+  },
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  },
+  "keywords": [
+    "github-copilot",
+    "agent-skill",
+    "windows-agi-mesh"
+  ]
+}

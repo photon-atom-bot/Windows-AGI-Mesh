@@ -1,0 +1,21 @@
+{
+  "name": "@alexandrepedrosaai/agi-mesh-contract-gate",
+  "version": "0.1.0",
+  "description": "GitHub Copilot Agent Skill for agi-mesh-contract-gate.",
+  "files": [
+    "SKILL.md"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/alexandrepedrosaai/Windows-AGI-Mesh.git",
+    "directory": ".github/skills/agi-mesh-contract-gate"
+  },
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  },
+  "keywords": [
+    "github-copilot",
+    "agent-skill",
+    "windows-agi-mesh"
+  ]
+}

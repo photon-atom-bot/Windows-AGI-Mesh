@@ -1,0 +1,21 @@
+{
+  "name": "@alexandrepedrosaai/quantum-meta-learning-syntax",
+  "version": "0.1.0",
+  "description": "GitHub Copilot Agent Skill for quantum-meta-learning-syntax.",
+  "files": [
+    "SKILL.md"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/alexandrepedrosaai/Windows-AGI-Mesh.git",
+    "directory": ".github/skills/quantum-meta-learning-syntax"
+  },
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  },
+  "keywords": [
+    "github-copilot",
+    "agent-skill",
+    "windows-agi-mesh"
+  ]
+}

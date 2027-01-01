@@ -1,0 +1,21 @@
+{
+  "name": "@alexandrepedrosaai/agi-mesh-benchmark-agent",
+  "version": "0.1.0",
+  "description": "GitHub Copilot Agent Skill for agi-mesh-benchmark-agent.",
+  "files": [
+    "SKILL.md"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/alexandrepedrosaai/Windows-AGI-Mesh.git",
+    "directory": ".github/skills/agi-mesh-benchmark-agent"
+  },
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  },
+  "keywords": [
+    "github-copilot",
+    "agent-skill",
+    "windows-agi-mesh"
+  ]
+}
